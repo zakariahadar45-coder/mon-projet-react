@@ -8,19 +8,13 @@ import ArticleDetail from './components/ArticleDetail';
 import NotFound from './components/NotFound';
 
 function App() {
-  return (
-    <div>
-      <NavBar />
+ return (
+ <div>
+ <h1>Bienvenue dans mon application React</h1>
+ <p>Mon application est déployée avec Vercel !</p>
+ </div>
+ );}
+export default App;
 
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/articles" element={<Articles />} />
-        <Route path="/articles/:id" element={<ArticleDetail />} />
-        <Route path="*" element={<NotFound />} />
-      </Routes>
-    </div>
-  );
-}
 
 export default App;
